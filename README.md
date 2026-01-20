@@ -1,57 +1,38 @@
-# Glowing Perigee - VoltaInvoice
+﻿# Volta-Invoice
 
-> 🧾 **Invoice Generator SaaS** - A micro-SaaS invoice generation system with Rust PDF engine, Go API, and Next.js frontend.
-
-## 📋 Overview
-
-Glowing Perigee (VoltaInvoice) is a multi-service invoice generator featuring a Rust-based PDF rendering engine, Go backend API, and Next.js dashboard. Designed for high-performance PDF generation.
+> **Invoice Generator SaaS** - Professional invoicing tool with Rust-based PDF engine.
 
 ---
 
-## 🛠️ Architecture
+**Volta-Invoice** (Glowing Perigee) is a high-performance invoice generation micro-SaaS. It combines a Go API gateway, a Next.js frontend, and a Rust core for blazing fast PDF rendering.
 
-```
-┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
-│   Next.js       │────▶│    Go API       │────▶│   Rust Core     │
-│   Frontend      │     │    Gateway      │     │   PDF Engine    │
-└─────────────────┘     └─────────────────┘     └─────────────────┘
-```
+## 🏗 Architecture
 
-### Components
-| Service | Technology | Purpose |
-|---------|------------|---------|
-| `frontend/` | Next.js | Invoice dashboard |
-| `backend/` | Go | API gateway |
-| `volta-core/` | Rust | PDF generation |
+- **Frontend**  : Next.js dashboard for managing invoices.
+- **Backend**   : Go API handling requests and auth.
+- **Core**      : Rust engine for PDF generation (WASM/Native).
 
----
+## 🛠 Tech Stack
 
-## 📁 Project Structure
-
-```
-glowing-perigee/
-├── frontend/         # Next.js dashboard
-├── backend/          # Go API server
-└── volta-core/       # Rust PDF engine
-```
-
----
+- **Frontend**  : Next.js, React
+- **Backend**   : Go (Gin/Echo)
+- **Engine**    : Rust (Printpdf / Lopdf)
 
 ## 🚀 Getting Started
 
-### Run All Services
 ```bash
-# Backend
-cd backend && go run .
-
 # Frontend
-cd frontend && npm run dev
+cd frontend
+npm install && npm run dev
 
-# Rust Core (compile)
-cd volta-core && cargo build --release
+# Backend
+cd backend
+go run .
+
+# PDF Engine
+cd volta-core
+cargo build --release
 ```
-
----
 
 ## 📄 License
 MIT
